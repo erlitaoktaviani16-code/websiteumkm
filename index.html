@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodStore - UMKM Makanan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="nav-container nav">
+      <div class="nav-brand">
+        <h1>Food<span>Store</span></h1>
+      </div>
+      <nav class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#daily-market">Daily Market</a>
+        <a href="#katalog">Katalog</a>
+        <a href="#register" class="btn btn-profile">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-container container">
+      <div class="row ai-center">
+        <div class="col-8">
+          <h1>Makan burger yang paling enak <span>cuma ada di sini</span></h1>
+          <p>Mau makan burger yang udah pasti enak dan terjangkau? Cuma di sini tempatnya!</p>
+          <div class="spacer-30"></div>
+          <a href="#katalog" class="btn">Lihat Menu</a>
+        </div>
+        <div class="col-4">
+          <img src="logooo.jpg" alt="Burger Utama" class="img-responsive">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>Tentang FoodStore</h2>
+      <p>
+        FoodStore adalah usaha burger UMKM yang berlokasi di Jakarta Selatan. Kami selalu mengutamakan bahan makanan berkualitas segar, daging sapi pilihan, dan resep saus buatan sendiri untuk memberikan rasa burger terbaik dengan harga terjangkau.
+      </p>
+    </div>
+  </section>
+
+  <section id="daily-market" class="daily-section">
+    <div class="container">
+      <h2>🔥 Daily Market (Promo Hari Ini)</h2>
+      <p class="sub-title">Dapatkan harga spesial terbatas untuk menu pilihan hari ini saja!</p>
+      
+      <div class="row">
+        <div class="col-4">
+          <div class="food-card">
+            <div class="fc-image">
+              <img src="promoo.jpeg" alt="Cheese Burger Promo" class="img-responsive">
+            </div>
+            <div class="fc-body">
+              <h3 class="fc-title">Cheese Burger Special</h3>
+              <p class="fc-text">Diskon harian khusus pembelian hari ini.</p>
+              <div class="fc-price">
+                <span class="price-tag">Promo Hari Ini</span>
+                <span class="price-num">Rp 22.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="katalog" class="food">
+    <div class="container">
+      <h2>Semua Menu Katalog</h2>
+      <div class="row">
+        
+        <div class="col-3">
+          <div class="food-card">
+            <div class="fc-image">
+              <img src="beef.jpeg" alt="Barbarian Burger" class="img-responsive">
+            </div>
+            <div class="fc-body">
+              <h3 class="fc-title">Barbarian Burger</h3>
+              <p class="fc-text">Spicy burger with onion ring and beef patty.</p>
+              <div class="fc-price">
+                <span class="price-tag">Start From</span>
+                <span class="price-num">Rp 40.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <div class="food-card">
+            <div class="fc-image">
+              <img src="cheese.jpg" alt="Cheese Burger" class="img-responsive">
+            </div>
+            <div class="fc-body">
+              <h3 class="fc-title">Cheese Burger</h3>
+              <p class="fc-text">Classic melted cheese burger with special sauce.</p>
+              <div class="fc-price">
+                <span class="price-tag">Start From</span>
+                <span class="price-num">Rp 35.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <div class="food-card">
+            <div class="fc-image">
+              <img src="cheesee.jpeg" alt="Double Beef Burger" class="img-responsive">
+            </div>
+            <div class="fc-body">
+              <h3 class="fc-title">Double Beef Burger</h3>
+              <p class="fc-text">Double beef patty with extra cheese.</p>
+              <div class="fc-price">
+                <span class="price-tag">Start From</span>
+                <span class="price-num">Rp 55.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <div class="food-card">
+            <div class="fc-image">
+              <img src="mon.jpg" alt="Monster Burger" class="img-responsive">
+            </div>
+            <div class="fc-body">
+              <h3 class="fc-title">Monster Burger</h3>
+              <p class="fc-text">Giant burger for extreme hunger experience.</p>
+              <div class="fc-price">
+                <span class="price-tag">Start From</span>
+                <span class="price-num">Rp 70.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="register-section">
+    <div class="container register-box">
+      <h2>Registrasi Akun</h2>
+      
+      <form class="register-form" action="#register" method="GET">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Masukkan password" required>
+        </div>
+        
+        <button type="submit" class="btn btn-submit">Daftar</button>
+      </form>
+
+    </div>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-container container">
+      <div class="row">
+        <div class="col-4">
+          <div class="footer-text">
+            <h3>FoodStore</h3>
+            <p>Restoran burger terenak yang ada di daerah Jakarta Selatan.</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <h3>Need Help?</h3>
+          <ul>
+            <li><a href="#">Franchise</a></li>
+            <li><a href="#">Partnership</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h3>Follow Us On</h3>
+          <div class="social-icons">
+            <img src="fb.jpg" height="32" alt="Facebook">
+            <img src="ig.jpg" height="32" alt="Instagram">
+            <img src="wa.jpg" height="32" alt="WhatsApp">
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+  document.querySelector('.register-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    document.querySelector('.register-box').innerHTML = `
+      <div style="text-align: center; padding: 30px; background: #fff; border-radius: 8px; border: 1px solid #ddd;">
+        <h2 style="color: #2e7d32; margin-bottom: 10px;">Registrasi Berhasil!</h2>
+        <p style="color: #666;">Akun kamu udah terdaftar. Selamat menikmati menu FoodStore!</p>
+      </div>
+    `;
+  });
+</script>
+
+</body>
+</html>
